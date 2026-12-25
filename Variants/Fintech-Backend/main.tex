@@ -1,0 +1,57 @@
+\documentclass{resume}
+\usepackage[left=0.3in,top=0.3in,right=0.3in,bottom=0.3in]{geometry}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+
+\name{Mishal Shah}
+\address{Jersey City, NJ (New York metro) \\ 480-937-7744 \\ mish95shah@gmail.com}
+\address{\href{https://www.linkedin.com/in/mishal95/}{linkedin.com/in/mishal95} \\ \href{https://github.com/mishal9}{github.com/mishal9}}
+
+\begin{document}
+\vspace{-0.5cm}
+Senior backend engineer, 6.5 years across financial systems: trade-processing APIs at HSBC (about 1M requests per minute), loan-pricing services at Better.com, and security platforms at Bloomberg.
+
+\begin{rSection}{Work Experience}
+\vspace{0.1cm}
+\begin{rSubsection}{Senior Software Engineer, Bloomberg LP, New York, NY}{June 2022 -- Present}{}{}
+\item Led a two-organization migration of a firewall-rule datastore serving 43 million requests per rolling seven-day period from a legacy dependency to a team-owned platform; coordinated the cutover across 19 consumer teams without downtime or API-contract changes.
+\item Architected an event-driven control plane integrated with at least 6 production services and 2 downstream enforcement systems; automated reconciliation, failure and timeout handling, and dependency-aware cleanup while processing 10,908 API requests and coordinating 1,149 policy deployments in a measured seven-day period.
+\item Closed a cross-owner authorization gap for server clusters and reusable security groups by replacing unaudited synchronous changes with traceable, owner-authorized decisions; preserved self-service through automatic approval of self-owned changes and blocked conflicting requests.
+\item Authored a cross-organization RFC that changed the migration design from distributed dual writes to a centralized write funnel after identifying data-drift risk from independent writers; aligned 2 organizations and 19 consumer teams on shadow validation, rollback gates, and a backward-compatible cutover.
+\item Drove a phased modernization of a URL-categorization platform serving 227,842 production API requests in a measured seven-day period; replaced spoofable client-supplied identities with cryptographically verified IAM in its successor service while preserving existing client contracts for a gradual, no-downtime migration.
+\item Mentored junior engineers and interviewed candidates, providing design and code feedback that supported engineer development and team growth.
+\end{rSubsection}
+
+\begin{rSubsection}{Software Engineer, Better.com, New York, NY}{June 2021 -- June 2022}{}{}
+\item Built a Python crawler and Go scraper that extracted 200 pricing rules from 30 investor files, reducing loan-pricing turnaround to under 30 seconds and manual effort by 80\%.
+\item Built an internal product-management API and event-driven AWS infrastructure using Go, AWS Lambda, Amazon RDS, Amazon EventBridge, Amazon SES, and Amazon S3.
+\item Designed the product data model and APIs, reducing new loan-product launch time by 50\%.
+\end{rSubsection}
+
+\begin{rSubsection}{Software Engineer, HSBC, India}{June 2016 -- July 2019}{}{}
+\item Accelerated financial-trade reconciliation by more than 90\%, from 3 hours to 10 seconds, by replacing legacy Java processing with microservices and Bash automation over an on-premises MongoDB datastore.
+\item Engineered a high-throughput trade API that processed approximately 1 million requests per minute using the Java Vert.x framework, gRPC, cursor-based pagination, and multicore servers.
+\item Cut investigation time for missing trades by approximately 40\% by introducing production anomaly detection and search capabilities with Elasticsearch and Dropwizard.
+\item Improved service fault tolerance by 10\% by replacing a queue-based fallback mechanism with a distributed in-memory cache for failed API requests.
+\end{rSubsection}
+\vspace{-0.1cm}
+\end{rSection}
+
+\vspace{0.2cm}
+\begin{rSection}{Technical Skills}
+\textbf{Languages}: Python, Go, Java, JavaScript \\
+\textbf{Architecture}: Distributed systems, event-driven architecture, REST/gRPC APIs, Kafka, IAM/OAuth \\
+\textbf{Infrastructure}: Django, FastAPI, Kubernetes, Docker, Terraform, AWS (Lambda, RDS, EventBridge, S3) \\
+\textbf{Data and Observability}: PostgreSQL, MySQL, MongoDB, DynamoDB, Elasticsearch, distributed tracing
+\vspace{-0.2cm}
+\end{rSection}
+
+\vspace{0.2cm}
+\begin{rSection}{Education}
+\textbf{Master of Science in Computer Science} \hfill August 2019 -- May 2021 \\
+\textit{Arizona State University, Tempe, Arizona} \\[0.05cm]
+\textbf{Bachelor of Engineering in Computer Engineering} \hfill June 2016 \\
+\textit{Gujarat Technological University, India}
+\end{rSection}
+
+\end{document}
